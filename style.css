@@ -141,3 +141,36 @@ body {
   0%,100% { transform: translateY(0); }
   50% { transform: translateY(-18px); }
 }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #gift {
+    font-size: 2rem;
+    padding: 10px 24px;
+  }
+
+  .gradient-text, .sparkles {
+    font-size: 3rem;
+    letter-spacing: 2px;
+  }
+
+  .mascot {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #gift {
+    font-size: 1.5rem;
+    padding: 8px 16px;
+  }
+
+  .gradient-text, .sparkles {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .mascot {
+    font-size: 2.5rem;
+  }
+}
